@@ -1,0 +1,1 @@
+<div class="col-lg-3"><aside class="sidebar p-3 mb-3"><div class="text-white fw-bold px-3 py-2">Admin menu</div><a href="dashboard.php">Dashboard</a><a href="events.php">Manage events</a><a href="registrations.php">Registrations</a><a href="users.php">Users</a><a href="/event_registration/logout.php">Log out</a></aside></div>

@@ -1,0 +1,1 @@
+<div class="col-lg-3"><aside class="sidebar p-3 mb-3"><div class="text-white fw-bold px-3 py-2">My account</div><a href="dashboard.php">Dashboard</a><a href="events.php">Browse events</a><a href="my_registrations.php">My registrations</a><a href="profile.php">My profile</a><a href="/event_registration/logout.php">Log out</a></aside></div>

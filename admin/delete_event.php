@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../includes/functions.php';require_login('admin');csrf_check();if($_SERVER['REQUEST_METHOD']!=='POST')go('events.php');$id=filter_input(INPUT_POST,'id',FILTER_VALIDATE_INT);$s=$pdo->prepare('DELETE FROM events WHERE id=?');$s->execute([$id]);flash('Event deleted.');go('events.php');
